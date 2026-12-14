@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { color-scheme: dark; background: #090909; }
+body { @apply bg-jet text-bone font-sans antialiased; padding-bottom: env(safe-area-inset-bottom, 0px); }
+@layer components {
+  .btn { @apply inline-block border border-bone bg-bone px-6 py-3 font-cond text-sm font-bold uppercase tracking-[.12em] text-jet transition hover:border-crimson hover:bg-crimson hover:text-bone; }
+  .btn-ghost { @apply bg-transparent text-bone; }
+  .badge { @apply px-2 py-[3px] font-cond text-[10px] font-bold uppercase tracking-[.12em]; }
+  .h-section { @apply mb-5 mt-14 font-display text-4xl leading-none sm:text-5xl; }
+  .field { @apply min-w-0 border border-line bg-charcoal px-3 py-2.5 text-bone; }
+}
