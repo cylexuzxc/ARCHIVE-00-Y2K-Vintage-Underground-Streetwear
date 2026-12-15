@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///workspaces/ARCHIVE-00-Y2K-Vintage-Underground-Streetwear/archive00-catalog/src/app/not-found.tsx"],"sourcesContent":["import Link from \"next/link\";\n\nexport default function NotFound() {\n  return (<div className=\"px-4 py-24 text-center\"><h1 className=\"font-display text-6xl\">NOT FOUND</h1><p className=\"my-4 text-mute\">This piece or page doesn’t exist.</p><Link href=\"/shop/\" className=\"btn\">Back to shop</Link></div>);\n}\n"],"names":["NotFound","className","href"],"mappings":";;;;;AAAA;;;AAEe,SAASA;IACtB,qBAAQ,sQAAC;QAAIC,WAAU;;0BAAyB,sQAAC;gBAAGA,WAAU;0BAAwB;;;;;;0BAAc,sQAAC;gBAAEA,WAAU;0BAAiB;;;;;;0BAAqC,sQAAC,kNAAI;gBAACC,MAAK;gBAASD,WAAU;0BAAM;;;;;;;;;;;;AAC7M"}}]
+}
